@@ -1,0 +1,114 @@
+[INFO] [1796902741.886996135] [warehouse_task_manager]: Warehouse Task Manager Initialized
+[INFO] [1796902741.887353052] [warehouse_task_manager]: [QUEUE] 3 tasks available
+[INFO] [1796902742.714733102] [warehouse_task_manager]: [MISSION] Warehouse mission started
+[INFO] [1796902742.715249761] [warehouse_task_manager]: [TASK] Selected TASK_002 | Priority: 1
+[INFO] [1796902742.715655440] [warehouse_task_manager]: [TASK] PICKUP_B -> DELIVERY_A
+[INFO] [1796902742.716054546] [warehouse_task_manager]: [STATE] IDLE -> MOVING_TO_PICKUP
+[INFO] [1796902742.716680332] [warehouse_task_manager]: [NAVIGATION] Moving to PICKUP_B
+[INFO] [1796902742.718506613] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902747.718588078] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_B | Distance: 5.64 m | Recoveries: 0
+[INFO] [1796902752.728560473] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_B | Distance: 3.91 m | Recoveries: 0
+[INFO] [1796902757.738931695] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_B | Distance: 2.16 m | Recoveries: 0
+[INFO] [1796902762.738797170] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_B | Distance: 0.44 m | Recoveries: 0
+[INFO] [1796902767.739186693] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_B | Distance: 0.12 m | Recoveries: 0
+[INFO] [1796902770.958506054] [warehouse_task_manager]: [SUCCESS] PICKUP_B reached
+[INFO] [1796902770.958786115] [warehouse_task_manager]: [STATE] MOVING_TO_PICKUP -> LOADING
+[INFO] [1796902770.959219957] [warehouse_task_manager]: [PICKUP] Loading payload...
+[INFO] [1796902774.216787417] [warehouse_task_manager]: [PICKUP] Payload loaded
+[INFO] [1796902774.217212062] [warehouse_task_manager]: [STATE] LOADING -> MOVING_TO_DELIVERY
+[INFO] [1796902774.218002720] [warehouse_task_manager]: [NAVIGATION] Moving to DELIVERY_A
+[INFO] [1796902774.219779607] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902779.229994504] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 8.94 m | Recoveries: 0
+[INFO] [1796902784.229776842] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 7.11 m | Recoveries: 0
+[INFO] [1796902789.229823501] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 5.34 m | Recoveries: 0
+[INFO] [1796902794.230438016] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 3.59 m | Recoveries: 0
+[INFO] [1796902799.240093131] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 1.86 m | Recoveries: 0
+[INFO] [1796902804.240054184] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 0.26 m | Recoveries: 0
+[INFO] [1796902809.239956800] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 0.09 m | Recoveries: 0
+[INFO] [1796902814.209580208] [warehouse_task_manager]: [SUCCESS] DELIVERY_A reached
+[INFO] [1796902814.209880497] [warehouse_task_manager]: [STATE] MOVING_TO_DELIVERY -> UNLOADING
+[INFO] [1796902814.210214390] [warehouse_task_manager]: [DELIVERY] Unloading payload...
+[INFO] [1796902817.224365822] [warehouse_task_manager]: [DELIVERY] Payload unloaded
+[INFO] [1796902817.224915564] [warehouse_task_manager]: [TASK COMPLETED] TASK_002 | Duration: 74.50 seconds
+[INFO] [1796902817.225298189] [warehouse_task_manager]: [STATE] UNLOADING -> IDLE
+[INFO] [1796902817.724432336] [warehouse_task_manager]: [TASK] Selected TASK_001 | Priority: 2
+[INFO] [1796902817.724987708] [warehouse_task_manager]: [TASK] PICKUP_A -> DELIVERY_B
+[INFO] [1796902817.725284019] [warehouse_task_manager]: [STATE] IDLE -> MOVING_TO_PICKUP
+[INFO] [1796902817.726041735] [warehouse_task_manager]: [NAVIGATION] Moving to PICKUP_A
+[INFO] [1796902817.727774267] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902822.727863048] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 5.74 m | Recoveries: 0
+[INFO] [1796902827.737676801] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 4.01 m | Recoveries: 0
+[INFO] [1796902832.747838024] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 2.34 m | Recoveries: 0
+[INFO] [1796902837.757822893] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 0.56 m | Recoveries: 0
+[INFO] [1796902842.757933801] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 0.09 m | Recoveries: 0
+[INFO] [1796902845.627433099] [warehouse_task_manager]: [SUCCESS] PICKUP_A reached
+[INFO] [1796902845.627723218] [warehouse_task_manager]: [STATE] MOVING_TO_PICKUP -> LOADING
+[INFO] [1796902845.628004922] [warehouse_task_manager]: [PICKUP] Loading payload...
+[INFO] [1796902848.731012282] [warehouse_task_manager]: [PICKUP] Payload loaded
+[INFO] [1796902848.731448849] [warehouse_task_manager]: [STATE] LOADING -> MOVING_TO_DELIVERY
+[INFO] [1796902848.732260106] [warehouse_task_manager]: [NAVIGATION] Moving to DELIVERY_B
+[INFO] [1796902848.733833256] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902853.734426653] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 9.23 m | Recoveries: 0
+[INFO] [1796902858.734387530] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 7.31 m | Recoveries: 0
+[INFO] [1796902863.734446391] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 5.53 m | Recoveries: 0
+[INFO] [1796902868.744023391] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 3.81 m | Recoveries: 0
+[INFO] [1796902873.744105055] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 2.09 m | Recoveries: 0
+[INFO] [1796902878.744021418] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 0.41 m | Recoveries: 0
+[INFO] [1796902883.744183429] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_B | Distance: 0.14 m | Recoveries: 0
+[INFO] [1796902885.634089058] [warehouse_task_manager]: [SUCCESS] DELIVERY_B reached
+[INFO] [1796902885.634637167] [warehouse_task_manager]: [STATE] MOVING_TO_DELIVERY -> UNLOADING
+[INFO] [1796902885.635128928] [warehouse_task_manager]: [DELIVERY] Unloading payload...
+[INFO] [1796902888.733259036] [warehouse_task_manager]: [DELIVERY] Payload unloaded
+[INFO] [1796902888.733673711] [warehouse_task_manager]: [TASK COMPLETED] TASK_001 | Duration: 71.00 seconds
+[INFO] [1796902888.734053711] [warehouse_task_manager]: [STATE] UNLOADING -> IDLE
+[INFO] [1796902889.233680285] [warehouse_task_manager]: [TASK] Selected TASK_003 | Priority: 3
+[INFO] [1796902889.234153932] [warehouse_task_manager]: [TASK] PICKUP_A -> DELIVERY_A
+[INFO] [1796902889.234470432] [warehouse_task_manager]: [STATE] IDLE -> MOVING_TO_PICKUP
+[INFO] [1796902889.235077983] [warehouse_task_manager]: [NAVIGATION] Moving to PICKUP_A
+[INFO] [1796902889.236705906] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902894.236760132] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 9.29 m | Recoveries: 0
+[INFO] [1796902899.246602343] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 7.48 m | Recoveries: 0
+[INFO] [1796902904.246939539] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 5.74 m | Recoveries: 0
+[INFO] [1796902909.246728495] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 3.78 m | Recoveries: 0
+[INFO] [1796902914.246920904] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 2.01 m | Recoveries: 0
+[INFO] [1796902919.246606605] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 0.36 m | Recoveries: 0
+[INFO] [1796902924.246560557] [warehouse_task_manager]: [FEEDBACK] Station: PICKUP_A | Distance: 0.11 m | Recoveries: 0
+[INFO] [1796902925.986639487] [warehouse_task_manager]: [SUCCESS] PICKUP_A reached
+[INFO] [1796902925.986997024] [warehouse_task_manager]: [STATE] MOVING_TO_PICKUP -> LOADING
+[INFO] [1796902925.987322922] [warehouse_task_manager]: [PICKUP] Loading payload...
+[INFO] [1796902929.234547065] [warehouse_task_manager]: [PICKUP] Payload loaded
+[INFO] [1796902929.234942173] [warehouse_task_manager]: [STATE] LOADING -> MOVING_TO_DELIVERY
+[INFO] [1796902929.235738712] [warehouse_task_manager]: [NAVIGATION] Moving to DELIVERY_A
+[INFO] [1796902929.237237150] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902934.237606555] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 5.41 m | Recoveries: 0
+[INFO] [1796902939.237619280] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 3.69 m | Recoveries: 0
+[INFO] [1796902944.237576356] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 1.96 m | Recoveries: 0
+[INFO] [1796902949.237563014] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 0.31 m | Recoveries: 0
+[INFO] [1796902954.247373436] [warehouse_task_manager]: [FEEDBACK] Station: DELIVERY_A | Distance: 0.07 m | Recoveries: 0
+[INFO] [1796902954.387267506] [warehouse_task_manager]: [SUCCESS] DELIVERY_A reached
+[INFO] [1796902954.387603442] [warehouse_task_manager]: [STATE] MOVING_TO_DELIVERY -> UNLOADING
+[INFO] [1796902954.387978292] [warehouse_task_manager]: [DELIVERY] Unloading payload...
+[INFO] [1796902957.735659034] [warehouse_task_manager]: [DELIVERY] Payload unloaded
+[INFO] [1796902957.736083238] [warehouse_task_manager]: [TASK COMPLETED] TASK_003 | Duration: 68.50 seconds
+[INFO] [1796902957.736444091] [warehouse_task_manager]: [STATE] UNLOADING -> IDLE
+[INFO] [1796902958.235689395] [warehouse_task_manager]: [QUEUE] All transportation tasks processed
+[INFO] [1796902958.236062021] [warehouse_task_manager]: [STATE] IDLE -> RETURN_HOME
+[INFO] [1796902958.236642571] [warehouse_task_manager]: [NAVIGATION] Moving to HOME
+[INFO] [1796902958.238103417] [warehouse_task_manager]: [NAVIGATION] Goal accepted
+[INFO] [1796902963.238492315] [warehouse_task_manager]: [FEEDBACK] Station: HOME | Distance: 3.96 m | Recoveries: 0
+[INFO] [1796902968.238404351] [warehouse_task_manager]: [FEEDBACK] Station: HOME | Distance: 1.96 m | Recoveries: 0
+[INFO] [1796902973.238424102] [warehouse_task_manager]: [FEEDBACK] Station: HOME | Distance: 0.34 m | Recoveries: 0
+[INFO] [1796902976.798305074] [warehouse_task_manager]: [SUCCESS] HOME reached
+[INFO] [1796902976.798566679] [warehouse_task_manager]: [STATE] RETURN_HOME -> COMPLETED
+[INFO] [1796902976.798823145] [warehouse_task_manager]: [MISSION] COMPLETED SUCCESSFULLY
+[INFO] [1796902976.799168278] [warehouse_task_manager]: ======================================
+[INFO] [1796902976.799440794] [warehouse_task_manager]: [STATISTICS] Total tasks: 3
+[INFO] [1796902976.799707339] [warehouse_task_manager]: [STATISTICS] Completed tasks: 3
+[INFO] [1796902976.800085896] [warehouse_task_manager]: [STATISTICS] Failed tasks: 0
+[INFO] [1796902976.800459173] [warehouse_task_manager]: [STATISTICS] Pending tasks: 0
+[INFO] [1796902976.800749313] [warehouse_task_manager]: [STATISTICS] Successful navigation goals: 7
+[INFO] [1796902976.801132598] [warehouse_task_manager]: [STATISTICS] Failed navigation goals: 0
+[INFO] [1796902976.801462984] [warehouse_task_manager]: [STATISTICS] Total retries: 0
+[INFO] [1796902976.801788010] [warehouse_task_manager]: [STATISTICS] Task completion rate: 100.00%
+[INFO] [1796902976.802153201] [warehouse_task_manager]: [STATISTICS] Mission duration: 234.06 seconds
+[INFO] [1796902976.802523933] [warehouse_task_manager]: ======================================

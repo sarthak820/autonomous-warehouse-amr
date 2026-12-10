@@ -1,0 +1,13 @@
+[INFO] [1796902555.434888474] [custom_astar_planner]: Custom A* Planner Initialized
+[INFO] [1796902557.085729171] [custom_astar_planner]: [MAP] Size: 201 x 200
+[INFO] [1796902557.086110334] [custom_astar_planner]: [MAP] Resolution: 0.05000000074505806 m
+[INFO] [1796902557.086531102] [custom_astar_planner]: [MAP] Blocked cells: 10066
+[INFO] [1796902576.541160189] [custom_astar_planner]: [START] World: (0.04940102586443183, -0.07708541273929742) | Grid: (101, 98)
+[INFO] [1796902576.541586277] [custom_astar_planner]: [GOAL] World: (-3.20, 3.72) | Grid: (36, 174)
+[INFO] [1796902576.561530594] [custom_astar_planner]: ======================================
+[INFO] [1796902576.562189343] [custom_astar_planner]: [A*] PATH FOUND SUCCESSFULLY
+[INFO] [1796902576.562631571] [custom_astar_planner]: [STATISTICS] Path length: 5.878 m
+[INFO] [1796902576.563089720] [custom_astar_planner]: [STATISTICS] Path cells: 102
+[INFO] [1796902576.563490550] [custom_astar_planner]: [STATISTICS] Expanded cells: 1855
+[INFO] [1796902576.563872534] [custom_astar_planner]: [STATISTICS] Planning time: 17.551 ms
+[INFO] [1796902576.564441393] [custom_astar_planner]: ======================================

@@ -1,0 +1,43 @@
+# ROS2 generated directories
+build/
+install/
+log/
+build_test/
+install_test/
+log_test/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary and backup files
+*.swp
+*.bak
+*_backup.py
+*~
+
+# ROS2 recordings
+*.db3
+*.mcap
+
+# Generated TF diagrams
+frames_*.pdf
+frames_*.gv
+
+# Runtime logs
+*.log
+
+# Preserve experimental evidence
+!experiments/logs/*.log
+
+# Local environment and credentials
+.env
+.env.*

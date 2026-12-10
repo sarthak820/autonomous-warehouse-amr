@@ -1,0 +1,36 @@
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: true
+
+    # Coordinate frames
+    odom_frame: my_amr/odom
+    map_frame: map
+    base_frame: my_amr/base_link
+
+    # LiDAR
+    scan_topic: /scan
+
+    # Mapping mode
+    mode: mapping
+
+    # Map resolution: 5 cm per grid cell
+    resolution: 0.05
+
+    # Minimum movement before processing another scan
+    minimum_travel_distance: 0.1
+    minimum_travel_heading: 0.1
+
+    # Scan processing
+    max_laser_range: 8.0
+    transform_timeout: 0.2
+    tf_buffer_duration: 30.0
+
+    # Map updates
+    map_update_interval: 2.0
+
+    # Scan matching
+    use_scan_matching: true
+    use_scan_barycenter: true
+
+    # Loop closure
+    do_loop_closing: true

@@ -1,0 +1,191 @@
+[INFO] [1796900722.005259351] [frontier_explorer]: Autonomous Frontier Explorer Started
+[INFO] [1796900725.249216255] [frontier_explorer]: [BFS] Connected cells: 1252 | All frontiers: 543 | Connected frontiers: 309
+[INFO] [1796900725.250193725] [frontier_explorer]: Frontiers: 309 | Clusters: 101 | Safe candidates: 35 | Available targets: 30
+[INFO] [1796900725.250896598] [frontier_explorer]: Selected target: (0.11, -0.19) | Distance: 0.22 m
+[INFO] [1796900725.253006690] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900725.255389444] [frontier_explorer]: [PLANNING] Valid path found: 8 poses
+[INFO] [1796900725.255886179] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900725.257328073] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900727.134764076] [frontier_explorer]: [WATCHDOG] Navigation: 1.9s | No progress: 0.0s | Remaining: 0.15606601536273956 | Recoveries: 0
+[INFO] [1796900729.135010084] [frontier_explorer]: [WATCHDOG] Navigation: 3.9s | No progress: 0.0s | Remaining: 0.12252485752105713 | Recoveries: 0
+[INFO] [1796900729.457981596] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900731.392994143] [frontier_explorer]: [BFS] Connected cells: 4469 | All frontiers: 2699 | Connected frontiers: 1402
+[INFO] [1796900731.394493094] [frontier_explorer]: Frontiers: 1402 | Clusters: 396 | Safe candidates: 122 | Available targets: 122
+[INFO] [1796900731.395329298] [frontier_explorer]: Selected target: (0.66, -0.26) | Distance: 0.55 m
+[INFO] [1796900731.421440885] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900731.424501997] [frontier_explorer]: [PLANNING] Valid path found: 23 poses
+[INFO] [1796900731.425002288] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900731.426308978] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900733.134892602] [frontier_explorer]: [WATCHDOG] Navigation: 1.7s | No progress: 0.0s | Remaining: 0.3103553354740143 | Recoveries: 0
+[INFO] [1796900735.135020497] [frontier_explorer]: [WATCHDOG] Navigation: 3.7s | No progress: 0.0s | Remaining: 0.11810868978500366 | Recoveries: 0
+[INFO] [1796900737.136692274] [frontier_explorer]: [WATCHDOG] Navigation: 5.7s | No progress: 0.0s | Remaining: 0.09310883283615112 | Recoveries: 0
+[INFO] [1796900737.626209974] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900739.634870117] [frontier_explorer]: [BFS] Connected cells: 21868 | All frontiers: 2358 | Connected frontiers: 2142
+[INFO] [1796900739.636773530] [frontier_explorer]: Frontiers: 2142 | Clusters: 913 | Safe candidates: 155 | Available targets: 155
+[INFO] [1796900739.637513884] [frontier_explorer]: Selected target: (2.75, -0.96) | Distance: 2.26 m
+[INFO] [1796900739.646806084] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900739.652179257] [frontier_explorer]: [PLANNING] Valid path found: 92 poses
+[INFO] [1796900739.652613104] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900739.653661337] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900741.137474165] [frontier_explorer]: [WATCHDOG] Navigation: 1.5s | No progress: 0.0s | Remaining: 1.981066107749939 | Recoveries: 0
+[INFO] [1796900743.138520955] [frontier_explorer]: [WATCHDOG] Navigation: 3.5s | No progress: 0.0s | Remaining: 1.3060657978057861 | Recoveries: 0
+[INFO] [1796900745.139581426] [frontier_explorer]: [WATCHDOG] Navigation: 5.5s | No progress: 0.0s | Remaining: 0.6060659289360046 | Recoveries: 0
+[INFO] [1796900747.139498550] [frontier_explorer]: [WATCHDOG] Navigation: 7.5s | No progress: 0.0s | Remaining: 0.23106610774993896 | Recoveries: 0
+[INFO] [1796900749.053751955] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900751.643228966] [frontier_explorer]: [BFS] Connected cells: 28165 | All frontiers: 1084 | Connected frontiers: 746
+[INFO] [1796900751.644568838] [frontier_explorer]: Frontiers: 746 | Clusters: 352 | Safe candidates: 118 | Available targets: 118
+[INFO] [1796900751.645122129] [frontier_explorer]: Selected target: (2.40, -2.06) | Distance: 1.17 m
+[INFO] [1796900751.648994538] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900751.653736915] [frontier_explorer]: [PLANNING] Valid path found: 45 poses
+[INFO] [1796900751.654124044] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900751.655169652] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900753.139477376] [frontier_explorer]: [WATCHDOG] Navigation: 1.5s | No progress: 0.0s | Remaining: 0.9810659289360046 | Recoveries: 0
+[INFO] [1796900755.140512157] [frontier_explorer]: [WATCHDOG] Navigation: 3.5s | No progress: 0.0s | Remaining: 0.3539344370365143 | Recoveries: 0
+[INFO] [1796900757.140652880] [frontier_explorer]: [WATCHDOG] Navigation: 5.5s | No progress: 0.0s | Remaining: 0.14572608470916748 | Recoveries: 0
+[INFO] [1796900758.685291923] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900761.621171747] [frontier_explorer]: [BFS] Connected cells: 29393 | All frontiers: 1087 | Connected frontiers: 716
+[INFO] [1796900761.622489187] [frontier_explorer]: Frontiers: 716 | Clusters: 278 | Safe candidates: 116 | Available targets: 116
+[INFO] [1796900761.623084217] [frontier_explorer]: Selected target: (-0.80, -2.83) | Distance: 3.36 m
+[INFO] [1796900761.626744397] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900761.632857404] [frontier_explorer]: [PLANNING] Valid path found: 135 poses
+[INFO] [1796900761.633241948] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900761.634329946] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900763.143424162] [frontier_explorer]: [WATCHDOG] Navigation: 1.5s | No progress: 0.0s | Remaining: 3.121943473815918 | Recoveries: 0
+[INFO] [1796900765.145350166] [frontier_explorer]: [WATCHDOG] Navigation: 3.5s | No progress: 0.0s | Remaining: 2.396003007888794 | Recoveries: 0
+[INFO] [1796900767.147997192] [frontier_explorer]: [WATCHDOG] Navigation: 5.5s | No progress: 0.0s | Remaining: 1.7108899354934692 | Recoveries: 0
+[INFO] [1796900769.147854322] [frontier_explorer]: [WATCHDOG] Navigation: 7.5s | No progress: 0.0s | Remaining: 1.0181927680969238 | Recoveries: 0
+[INFO] [1796900771.156486925] [frontier_explorer]: [WATCHDOG] Navigation: 9.5s | No progress: 0.0s | Remaining: 0.3987243175506592 | Recoveries: 0
+[INFO] [1796900773.167653102] [frontier_explorer]: [WATCHDOG] Navigation: 11.5s | No progress: 0.0s | Remaining: 0.15301354229450226 | Recoveries: 0
+[INFO] [1796900773.574676069] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900775.575543910] [frontier_explorer]: [BFS] Connected cells: 31344 | All frontiers: 471 | Connected frontiers: 368
+[INFO] [1796900775.576710997] [frontier_explorer]: Frontiers: 368 | Clusters: 170 | Safe candidates: 76 | Available targets: 76
+[INFO] [1796900775.577242337] [frontier_explorer]: Selected target: (-1.80, -2.91) | Distance: 1.09 m
+[INFO] [1796900775.579664597] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900775.584293330] [frontier_explorer]: [PLANNING] Valid path found: 45 poses
+[INFO] [1796900775.584713131] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900775.585788004] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900777.176846567] [frontier_explorer]: [WATCHDOG] Navigation: 1.6s | No progress: 0.0s | Remaining: 0.7318756580352783 | Recoveries: 0
+[INFO] [1796900779.177010747] [frontier_explorer]: [WATCHDOG] Navigation: 3.6s | No progress: 0.0s | Remaining: 0.2310660183429718 | Recoveries: 0
+[INFO] [1796900780.575831164] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900783.496722075] [frontier_explorer]: [BFS] Connected cells: 31493 | All frontiers: 433 | Connected frontiers: 361
+[INFO] [1796900783.497707080] [frontier_explorer]: Frontiers: 361 | Clusters: 167 | Safe candidates: 61 | Available targets: 61
+[INFO] [1796900783.498236586] [frontier_explorer]: Selected target: (-2.31, -2.61) | Distance: 0.67 m
+[INFO] [1796900783.500465222] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900783.505202891] [frontier_explorer]: [PLANNING] Valid path found: 33 poses
+[INFO] [1796900783.505619395] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900783.506420433] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900785.176628934] [frontier_explorer]: [WATCHDOG] Navigation: 1.7s | No progress: 0.0s | Remaining: 0.43535539507865906 | Recoveries: 0
+[INFO] [1796900787.176684485] [frontier_explorer]: [WATCHDOG] Navigation: 3.7s | No progress: 0.0s | Remaining: 0.08535534143447876 | Recoveries: 0
+[INFO] [1796900788.286759810] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900791.505924148] [frontier_explorer]: [BFS] Connected cells: 31618 | All frontiers: 477 | Connected frontiers: 373
+[INFO] [1796900791.506846083] [frontier_explorer]: Frontiers: 373 | Clusters: 158 | Safe candidates: 66 | Available targets: 66
+[INFO] [1796900791.507361183] [frontier_explorer]: Selected target: (-3.36, 1.34) | Distance: 4.17 m
+[INFO] [1796900791.509603965] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900791.516418544] [frontier_explorer]: [PLANNING] Valid path found: 176 poses
+[INFO] [1796900791.516816584] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900791.517901376] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900793.176516130] [frontier_explorer]: [WATCHDOG] Navigation: 1.7s | No progress: 0.0s | Remaining: 3.7810661792755127 | Recoveries: 0
+[INFO] [1796900795.176573209] [frontier_explorer]: [WATCHDOG] Navigation: 3.7s | No progress: 0.0s | Remaining: 3.070777654647827 | Recoveries: 0
+[INFO] [1796900797.202817972] [frontier_explorer]: [WATCHDOG] Navigation: 5.7s | No progress: 0.0s | Remaining: 2.4042739868164062 | Recoveries: 0
+[INFO] [1796900799.218823022] [frontier_explorer]: [WATCHDOG] Navigation: 7.7s | No progress: 0.0s | Remaining: 1.695777177810669 | Recoveries: 0
+[INFO] [1796900801.236676735] [frontier_explorer]: [WATCHDOG] Navigation: 9.7s | No progress: 0.0s | Remaining: 0.9957772493362427 | Recoveries: 0
+[INFO] [1796900803.236444673] [frontier_explorer]: [WATCHDOG] Navigation: 11.7s | No progress: 0.0s | Remaining: 0.3709055781364441 | Recoveries: 0
+[INFO] [1796900805.218107408] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900807.582824340] [frontier_explorer]: [BFS] Connected cells: 33902 | All frontiers: 466 | Connected frontiers: 385
+[INFO] [1796900807.583877723] [frontier_explorer]: Frontiers: 385 | Clusters: 184 | Safe candidates: 71 | Available targets: 71
+[INFO] [1796900807.584411277] [frontier_explorer]: Selected target: (-3.54, 2.29) | Distance: 1.05 m
+[INFO] [1796900807.586891006] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900807.591767527] [frontier_explorer]: [PLANNING] Valid path found: 38 poses
+[INFO] [1796900807.592152291] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900807.593358722] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900809.236487286] [frontier_explorer]: [WATCHDOG] Navigation: 1.6s | No progress: 0.0s | Remaining: 0.7763864994049072 | Recoveries: 0
+[INFO] [1796900811.236543057] [frontier_explorer]: [WATCHDOG] Navigation: 3.6s | No progress: 0.0s | Remaining: 0.23535561561584473 | Recoveries: 0
+[INFO] [1796900812.273620184] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900815.555454837] [frontier_explorer]: [BFS] Connected cells: 34515 | All frontiers: 331 | Connected frontiers: 295
+[INFO] [1796900815.556324224] [frontier_explorer]: Frontiers: 295 | Clusters: 139 | Safe candidates: 54 | Available targets: 54
+[INFO] [1796900815.556905478] [frontier_explorer]: Selected target: (-3.14, 2.79) | Distance: 0.70 m
+[INFO] [1796900815.558907317] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900815.564004544] [frontier_explorer]: [PLANNING] Valid path found: 27 poses
+[INFO] [1796900815.564449181] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900815.565601801] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900817.236581775] [frontier_explorer]: [WATCHDOG] Navigation: 1.7s | No progress: 0.0s | Remaining: 0.3977700173854828 | Recoveries: 0
+[INFO] [1796900819.236703891] [frontier_explorer]: [WATCHDOG] Navigation: 3.7s | No progress: 0.0s | Remaining: 0.14954929053783417 | Recoveries: 0
+[INFO] [1796900821.215687362] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900823.540675456] [frontier_explorer]: [BFS] Connected cells: 34848 | All frontiers: 238 | Connected frontiers: 192
+[INFO] [1796900823.541638299] [frontier_explorer]: Frontiers: 192 | Clusters: 93 | Safe candidates: 50 | Available targets: 50
+[INFO] [1796900823.542283524] [frontier_explorer]: Selected target: (-1.64, 3.44) | Distance: 1.73 m
+[INFO] [1796900823.543785602] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900823.548807277] [frontier_explorer]: [PLANNING] Valid path found: 69 poses
+[INFO] [1796900823.549156574] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900823.550256084] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900825.239072324] [frontier_explorer]: [WATCHDOG] Navigation: 1.7s | No progress: 0.0s | Remaining: 1.2853553295135498 | Recoveries: 0
+[INFO] [1796900827.239318643] [frontier_explorer]: [WATCHDOG] Navigation: 3.7s | No progress: 0.0s | Remaining: 0.5853554606437683 | Recoveries: 0
+[INFO] [1796900829.239190660] [frontier_explorer]: [WATCHDOG] Navigation: 5.7s | No progress: 0.0s | Remaining: 0.18535535037517548 | Recoveries: 0
+[INFO] [1796900830.590685906] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900833.373134030] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 36 | Connected frontiers: 25
+[INFO] [1796900833.373686931] [frontier_explorer]: Frontiers: 25 | Clusters: 16 | Safe candidates: 3 | Available targets: 3
+[INFO] [1796900833.374304915] [frontier_explorer]: Selected target: (3.56, 2.24) | Distance: 5.41 m
+[INFO] [1796900833.375011365] [frontier_explorer]: [PLANNING] Checking path availability
+[INFO] [1796900833.385980959] [frontier_explorer]: [PLANNING] Valid path found: 224 poses
+[INFO] [1796900833.386522559] [frontier_explorer]: [NAVIGATING] Sending exploration goal
+[INFO] [1796900833.388136768] [frontier_explorer]: [NAVIGATING] Goal accepted
+[INFO] [1796900835.239214969] [frontier_explorer]: [WATCHDOG] Navigation: 1.9s | No progress: 0.0s | Remaining: 5.181066036224365 | Recoveries: 0
+[INFO] [1796900837.240320595] [frontier_explorer]: [WATCHDOG] Navigation: 3.9s | No progress: 0.0s | Remaining: 4.474384784698486 | Recoveries: 0
+[INFO] [1796900839.241383563] [frontier_explorer]: [WATCHDOG] Navigation: 5.9s | No progress: 0.0s | Remaining: 3.8060662746429443 | Recoveries: 0
+[INFO] [1796900841.241382288] [frontier_explorer]: [WATCHDOG] Navigation: 7.9s | No progress: 0.0s | Remaining: 3.1060659885406494 | Recoveries: 0
+[INFO] [1796900843.241448271] [frontier_explorer]: [WATCHDOG] Navigation: 9.9s | No progress: 0.0s | Remaining: 2.4310662746429443 | Recoveries: 0
+[INFO] [1796900845.241471385] [frontier_explorer]: [WATCHDOG] Navigation: 11.9s | No progress: 0.0s | Remaining: 1.7310657501220703 | Recoveries: 0
+[INFO] [1796900847.242411877] [frontier_explorer]: [WATCHDOG] Navigation: 13.9s | No progress: 0.0s | Remaining: 1.0560660362243652 | Recoveries: 0
+[INFO] [1796900849.243468910] [frontier_explorer]: [WATCHDOG] Navigation: 15.9s | No progress: 0.0s | Remaining: 0.38106590509414673 | Recoveries: 0
+[INFO] [1796900851.245543750] [frontier_explorer]: [WATCHDOG] Navigation: 17.9s | No progress: 0.0s | Remaining: 0.1767766922712326 | Recoveries: 0
+[INFO] [1796900853.245426474] [frontier_explorer]: [WATCHDOG] Navigation: 19.9s | No progress: 0.0s | Remaining: 0.15606601536273956 | Recoveries: 0
+[INFO] [1796900853.947780269] [frontier_explorer]: [SUCCESS] Exploration target reached
+[INFO] [1796900855.352254138] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 10 | Connected frontiers: 0
+[INFO] [1796900855.352748659] [frontier_explorer]: Frontiers: 0 | Clusters: 0 | Safe candidates: 0 | Available targets: 0
+[INFO] [1796900855.353102927] [frontier_explorer]: [COMPLETION] Confirmation 1/5 | Stable for 0.0s
+[INFO] [1796900857.351168802] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 10 | Connected frontiers: 0
+[INFO] [1796900857.351770325] [frontier_explorer]: Frontiers: 0 | Clusters: 0 | Safe candidates: 0 | Available targets: 0
+[INFO] [1796900857.352329287] [frontier_explorer]: [COMPLETION] Confirmation 2/5 | Stable for 2.0s
+[INFO] [1796900859.349639451] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 10 | Connected frontiers: 0
+[INFO] [1796900859.350090801] [frontier_explorer]: Frontiers: 0 | Clusters: 0 | Safe candidates: 0 | Available targets: 0
+[INFO] [1796900859.350468802] [frontier_explorer]: [COMPLETION] Confirmation 3/5 | Stable for 4.0s
+[INFO] [1796900861.353479660] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 10 | Connected frontiers: 0
+[INFO] [1796900861.353920350] [frontier_explorer]: Frontiers: 0 | Clusters: 0 | Safe candidates: 0 | Available targets: 0
+[INFO] [1796900861.354243719] [frontier_explorer]: [COMPLETION] Confirmation 4/5 | Stable for 6.0s
+[INFO] [1796900863.353999048] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 10 | Connected frontiers: 0
+[INFO] [1796900863.354478651] [frontier_explorer]: Frontiers: 0 | Clusters: 0 | Safe candidates: 0 | Available targets: 0
+[INFO] [1796900863.354992629] [frontier_explorer]: [COMPLETION] Confirmation 5/5 | Stable for 8.0s
+[INFO] [1796900865.351099848] [frontier_explorer]: [BFS] Connected cells: 36168 | All frontiers: 10 | Connected frontiers: 0
+[INFO] [1796900865.351606823] [frontier_explorer]: Frontiers: 0 | Clusters: 0 | Safe candidates: 0 | Available targets: 0
+[INFO] [1796900865.352020312] [frontier_explorer]: [COMPLETION] Confirmation 6/5 | Stable for 10.0s
+[INFO] [1796900865.352308655] [frontier_explorer]: ======================================
+[INFO] [1796900865.352652161] [frontier_explorer]: [MISSION COMPLETE] Exploration criteria satisfied
+[INFO] [1796900865.352966654] [frontier_explorer]: [STATISTICS] Successful goals: 12
+[INFO] [1796900865.353236852] [frontier_explorer]: [STATISTICS] Failed target attempts: 0
+[INFO] [1796900865.353613291] [frontier_explorer]: [STATISTICS] Automatic watchdog recoveries: 0
+[INFO] [1796900865.353906994] [frontier_explorer]: [STATISTICS] Exploration time: 2 min 20.0 sec
+[INFO] [1796900865.354193524] [frontier_explorer]: [STATISTICS] Initial frontiers: 309
+[INFO] [1796900865.354582707] [frontier_explorer]: [STATISTICS] Remaining frontiers: 0
+[INFO] [1796900865.354896127] [frontier_explorer]: [STATISTICS] Frontier reduction: 100.00%
+[INFO] [1796900865.355201592] [frontier_explorer]: ======================================
+[INFO] [1796900865.355637743] [frontier_explorer]: [MAP SAVER] Saving final warehouse map
+[INFO] [1796900865.655962349] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796900865.656073428] [map_saver]: Creating
+[INFO] [1796900865.656124093] [map_saver]: Configuring
+[INFO] [1796900865.659746564] [map_saver]: Saving map from 'map' topic to '/home/sarthak/amr_ws/maps/autonomous_warehouse_optimized_map' file
+[WARN] [1796900865.659794955] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1796900865.659808761] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1796900866.004447510] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1796900866.004495119] [map_io]: Received a 201 X 200 map @ 0.05 m/pix
+[INFO] [1796900866.026810489] [map_io]: Writing map occupancy data to /home/sarthak/amr_ws/maps/autonomous_warehouse_optimized_map.pgm
+[INFO] [1796900866.027434794] [map_io]: Writing map metadata to /home/sarthak/amr_ws/maps/autonomous_warehouse_optimized_map.yaml
+[INFO] [1796900866.027533831] [map_io]: Map saved
+[INFO] [1796900866.027548829] [map_saver]: Map saved successfully
+[INFO] [1796900866.029022344] [map_saver]: Destroying
+[INFO] [1796900867.257459164] [frontier_explorer]: [MAP SAVER] Map saved successfully
+[INFO] [1796900867.257887601] [frontier_explorer]: [MAP SAVER] /home/sarthak/amr_ws/maps/autonomous_warehouse_optimized_map.pgm
+[INFO] [1796900867.258224405] [frontier_explorer]: [MAP SAVER] /home/sarthak/amr_ws/maps/autonomous_warehouse_optimized_map.yaml
+[INFO] [1796900867.258621523] [frontier_explorer]: [COMPLETED] Autonomous exploration stopped. No further navigation goals will be sent.

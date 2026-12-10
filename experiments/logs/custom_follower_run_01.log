@@ -1,0 +1,16 @@
+[INFO] [1796902555.572965610] [custom_path_follower]: Custom Path Follower Initialized
+[INFO] [1796902555.573466179] [custom_path_follower]: Waiting for a new custom A* path...
+[INFO] [1796902576.563897972] [custom_path_follower]: [PATH] Received 102 poses
+[INFO] [1796902576.564339129] [custom_path_follower]: [NAVIGATION] Sending custom path to Nav2
+[INFO] [1796902576.566629622] [custom_path_follower]: [NAVIGATION] Custom path accepted
+[INFO] [1796902581.568556556] [custom_path_follower]: [FEEDBACK] Distance remaining: 4.37 m | Speed: 0.350 m/s
+[INFO] [1796902586.618549025] [custom_path_follower]: [FEEDBACK] Distance remaining: 3.02 m | Speed: 0.350 m/s
+[INFO] [1796902591.668880295] [custom_path_follower]: [FEEDBACK] Distance remaining: 2.73 m | Speed: 0.350 m/s
+[INFO] [1796902595.666835078] [custom_path_follower]: [SUCCESS] Destination reached
+[INFO] [1796902595.667260464] [custom_path_follower]: ======================================
+[INFO] [1796902595.667566074] [custom_path_follower]: [STATISTICS] Execution time: 19.10 seconds
+[INFO] [1796902595.667921668] [custom_path_follower]: [STATISTICS] Successful paths: 1
+[INFO] [1796902595.668372963] [custom_path_follower]: [STATISTICS] Failed paths: 0
+[INFO] [1796902595.668708119] [custom_path_follower]: [STATISTICS] Success rate: 100.00%
+[INFO] [1796902595.669019690] [custom_path_follower]: ======================================
+[INFO] [1796902595.669485042] [custom_path_follower]: Ready for next custom path

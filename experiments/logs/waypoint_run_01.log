@@ -1,0 +1,54 @@
+[INFO] [1796901671.723647730] [waypoint_navigator]: Waypoint Navigator Initialized
+[INFO] [1796901671.724056593] [waypoint_navigator]: Waiting for Nav2 action server...
+[INFO] [1796901673.475587303] [waypoint_navigator]: [MISSION] Starting mission with 6 waypoints
+[INFO] [1796901673.476128591] [waypoint_navigator]: [GOAL] WP1: x=3.50, y=0.00, yaw=90.0
+[INFO] [1796901673.654109117] [waypoint_navigator]: [NAVIGATION] Goal accepted
+[INFO] [1796901673.654849316] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.00 m | Recoveries: 0
+[INFO] [1796901678.659994000] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.66 m | Recoveries: 0
+[INFO] [1796901683.670133113] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.07 m | Recoveries: 0
+[INFO] [1796901685.799855849] [waypoint_navigator]: [SUCCESS] WP1 reached in 414.69 seconds
+[INFO] [1796901685.800461961] [waypoint_navigator]: [GOAL] WP2: x=3.50, y=3.50, yaw=180.0
+[INFO] [1796901685.801643375] [waypoint_navigator]: [NAVIGATION] Goal accepted
+[INFO] [1796901690.801956823] [waypoint_navigator]: [FEEDBACK] Distance remaining: 1.94 m | Recoveries: 0
+[INFO] [1796901695.811956306] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.31 m | Recoveries: 0
+[INFO] [1796901700.822054282] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.09 m | Recoveries: 0
+[INFO] [1796901702.451788312] [waypoint_navigator]: [SUCCESS] WP2 reached in 16.65 seconds
+[INFO] [1796901702.452205571] [waypoint_navigator]: [GOAL] WP3: x=-3.50, y=3.50, yaw=-90.0
+[INFO] [1796901702.453331809] [waypoint_navigator]: [NAVIGATION] Goal accepted
+[INFO] [1796901707.453881111] [waypoint_navigator]: [FEEDBACK] Distance remaining: 5.41 m | Recoveries: 0
+[INFO] [1796901712.454032988] [waypoint_navigator]: [FEEDBACK] Distance remaining: 3.68 m | Recoveries: 0
+[INFO] [1796901717.453842676] [waypoint_navigator]: [FEEDBACK] Distance remaining: 2.01 m | Recoveries: 0
+[INFO] [1796901722.453924573] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.36 m | Recoveries: 0
+[INFO] [1796901727.463786713] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.11 m | Recoveries: 0
+[INFO] [1796901730.603853020] [waypoint_navigator]: [SUCCESS] WP3 reached in 28.15 seconds
+[INFO] [1796901730.604260510] [waypoint_navigator]: [GOAL] WP4: x=-3.50, y=-3.50, yaw=0.0
+[INFO] [1796901730.605203094] [waypoint_navigator]: [NAVIGATION] Goal accepted
+[INFO] [1796901735.605972462] [waypoint_navigator]: [FEEDBACK] Distance remaining: 5.41 m | Recoveries: 0
+[INFO] [1796901740.605880548] [waypoint_navigator]: [FEEDBACK] Distance remaining: 3.71 m | Recoveries: 0
+[INFO] [1796901745.605909684] [waypoint_navigator]: [FEEDBACK] Distance remaining: 1.99 m | Recoveries: 0
+[INFO] [1796901750.605880107] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.34 m | Recoveries: 0
+[INFO] [1796901755.616054441] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.12 m | Recoveries: 0
+[INFO] [1796901758.005587449] [waypoint_navigator]: [SUCCESS] WP4 reached in 27.40 seconds
+[INFO] [1796901758.006063771] [waypoint_navigator]: [GOAL] WP5: x=3.50, y=-3.50, yaw=90.0
+[INFO] [1796901758.007019058] [waypoint_navigator]: [NAVIGATION] Goal accepted
+[INFO] [1796901763.007636015] [waypoint_navigator]: [FEEDBACK] Distance remaining: 5.44 m | Recoveries: 0
+[INFO] [1796901768.017509160] [waypoint_navigator]: [FEEDBACK] Distance remaining: 3.71 m | Recoveries: 0
+[INFO] [1796901773.017486920] [waypoint_navigator]: [FEEDBACK] Distance remaining: 1.99 m | Recoveries: 0
+[INFO] [1796901778.017527936] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.34 m | Recoveries: 0
+[INFO] [1796901783.027547677] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.12 m | Recoveries: 0
+[INFO] [1796901783.657363452] [waypoint_navigator]: [SUCCESS] WP5 reached in 25.65 seconds
+[INFO] [1796901783.657778676] [waypoint_navigator]: [GOAL] HOME: x=0.00, y=0.00, yaw=0.0
+[INFO] [1796901783.658867378] [waypoint_navigator]: [NAVIGATION] Goal accepted
+[INFO] [1796901788.659165146] [waypoint_navigator]: [FEEDBACK] Distance remaining: 4.07 m | Recoveries: 0
+[INFO] [1796901793.659100727] [waypoint_navigator]: [FEEDBACK] Distance remaining: 2.16 m | Recoveries: 0
+[INFO] [1796901798.669144484] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.43 m | Recoveries: 0
+[INFO] [1796901803.679079554] [waypoint_navigator]: [FEEDBACK] Distance remaining: 0.11 m | Recoveries: 0
+[INFO] [1796901805.309167481] [waypoint_navigator]: [SUCCESS] HOME reached in 21.65 seconds
+[INFO] [1796901805.309631047] [waypoint_navigator]: ======================================
+[INFO] [1796901805.309903087] [waypoint_navigator]: [MISSION] COMPLETED SUCCESSFULLY
+[INFO] [1796901805.310219943] [waypoint_navigator]: [STATISTICS] Planned waypoints: 6
+[INFO] [1796901805.310559161] [waypoint_navigator]: [STATISTICS] Successful goals: 6
+[INFO] [1796901805.310849947] [waypoint_navigator]: [STATISTICS] Failed goals: 0
+[INFO] [1796901805.311175780] [waypoint_navigator]: [STATISTICS] Success rate: 100.00%
+[INFO] [1796901805.311618847] [waypoint_navigator]: [STATISTICS] Mission duration: 534.20 seconds
+[INFO] [1796901805.311928088] [waypoint_navigator]: ======================================

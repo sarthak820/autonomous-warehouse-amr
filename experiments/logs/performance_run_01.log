@@ -1,0 +1,145 @@
+[INFO] [1796900721.663622555] [performance_monitor]: Performance Monitor Started
+[INFO] [1796900723.048750216] [performance_monitor]: ======================================
+[INFO] [1796900723.049195765] [performance_monitor]: [PERFORMANCE] Total distance: 0.000 m
+[INFO] [1796900723.049902746] [performance_monitor]: [PERFORMANCE] Average velocity: 0.000 m/s
+[INFO] [1796900723.050413908] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.000 m/s
+[INFO] [1796900723.050851050] [performance_monitor]: [PERFORMANCE] Moving time: 0.00 s (0.00%)
+[INFO] [1796900723.051295066] [performance_monitor]: [PERFORMANCE] Stationary time: 0.00 s (0.00%)
+[INFO] [1796900723.051768036] [performance_monitor]: [PERFORMANCE] Total duration: 0.00 s
+[INFO] [1796900723.052240305] [performance_monitor]: ======================================
+[INFO] [1796900731.134622936] [performance_monitor]: ======================================
+[INFO] [1796900731.135076570] [performance_monitor]: [PERFORMANCE] Total distance: 0.175 m
+[INFO] [1796900731.135434274] [performance_monitor]: [PERFORMANCE] Average velocity: 0.021 m/s
+[INFO] [1796900731.135901824] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.111 m/s
+[INFO] [1796900731.136327094] [performance_monitor]: [PERFORMANCE] Moving time: 4.20 s (51.60%)
+[INFO] [1796900731.136731275] [performance_monitor]: [PERFORMANCE] Stationary time: 3.94 s (48.40%)
+[INFO] [1796900731.137249029] [performance_monitor]: [PERFORMANCE] Total duration: 8.14 s
+[INFO] [1796900731.137635376] [performance_monitor]: ======================================
+[INFO] [1796900741.137390318] [performance_monitor]: ======================================
+[INFO] [1796900741.137812713] [performance_monitor]: [PERFORMANCE] Total distance: 1.133 m
+[INFO] [1796900741.138137173] [performance_monitor]: [PERFORMANCE] Average velocity: 0.062 m/s
+[INFO] [1796900741.138561652] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900741.138846659] [performance_monitor]: [PERFORMANCE] Moving time: 11.84 s (65.27%)
+[INFO] [1796900741.139200455] [performance_monitor]: [PERFORMANCE] Stationary time: 6.30 s (34.73%)
+[INFO] [1796900741.139599225] [performance_monitor]: [PERFORMANCE] Total duration: 18.14 s
+[INFO] [1796900741.139997385] [performance_monitor]: ======================================
+[INFO] [1796900751.139347845] [performance_monitor]: ======================================
+[INFO] [1796900751.139826616] [performance_monitor]: [PERFORMANCE] Total distance: 2.964 m
+[INFO] [1796900751.140162328] [performance_monitor]: [PERFORMANCE] Average velocity: 0.105 m/s
+[INFO] [1796900751.140521224] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900751.141016596] [performance_monitor]: [PERFORMANCE] Moving time: 19.90 s (70.72%)
+[INFO] [1796900751.141331439] [performance_monitor]: [PERFORMANCE] Stationary time: 8.24 s (29.28%)
+[INFO] [1796900751.141710152] [performance_monitor]: [PERFORMANCE] Total duration: 28.14 s
+[INFO] [1796900751.142187791] [performance_monitor]: ======================================
+[INFO] [1796900761.141695014] [performance_monitor]: ======================================
+[INFO] [1796900761.142091711] [performance_monitor]: [PERFORMANCE] Total distance: 4.179 m
+[INFO] [1796900761.142467237] [performance_monitor]: [PERFORMANCE] Average velocity: 0.110 m/s
+[INFO] [1796900761.142802489] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900761.143233169] [performance_monitor]: [PERFORMANCE] Moving time: 27.00 s (70.79%)
+[INFO] [1796900761.143559704] [performance_monitor]: [PERFORMANCE] Stationary time: 11.14 s (29.21%)
+[INFO] [1796900761.143916065] [performance_monitor]: [PERFORMANCE] Total duration: 38.14 s
+[INFO] [1796900761.144380168] [performance_monitor]: ======================================
+[INFO] [1796900771.156262422] [performance_monitor]: ======================================
+[INFO] [1796900771.156816475] [performance_monitor]: [PERFORMANCE] Total distance: 7.276 m
+[INFO] [1796900771.157159781] [performance_monitor]: [PERFORMANCE] Average velocity: 0.151 m/s
+[INFO] [1796900771.157545407] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900771.157894675] [performance_monitor]: [PERFORMANCE] Moving time: 36.44 s (75.70%)
+[INFO] [1796900771.158189179] [performance_monitor]: [PERFORMANCE] Stationary time: 11.70 s (24.30%)
+[INFO] [1796900771.158546592] [performance_monitor]: [PERFORMANCE] Total duration: 48.14 s
+[INFO] [1796900771.158964178] [performance_monitor]: ======================================
+[INFO] [1796900781.176328637] [performance_monitor]: ======================================
+[INFO] [1796900781.176772032] [performance_monitor]: [PERFORMANCE] Total distance: 8.550 m
+[INFO] [1796900781.179748906] [performance_monitor]: [PERFORMANCE] Average velocity: 0.147 m/s
+[INFO] [1796900781.180028713] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900781.180307077] [performance_monitor]: [PERFORMANCE] Moving time: 43.90 s (75.51%)
+[INFO] [1796900781.180646906] [performance_monitor]: [PERFORMANCE] Stationary time: 14.24 s (24.49%)
+[INFO] [1796900781.180927404] [performance_monitor]: [PERFORMANCE] Total duration: 58.14 s
+[INFO] [1796900781.181197643] [performance_monitor]: ======================================
+[INFO] [1796900791.176304324] [performance_monitor]: ======================================
+[INFO] [1796900791.176709767] [performance_monitor]: [PERFORMANCE] Total distance: 9.137 m
+[INFO] [1796900791.177008610] [performance_monitor]: [PERFORMANCE] Average velocity: 0.134 m/s
+[INFO] [1796900791.177331658] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900791.177769913] [performance_monitor]: [PERFORMANCE] Moving time: 48.70 s (71.47%)
+[INFO] [1796900791.178208398] [performance_monitor]: [PERFORMANCE] Stationary time: 19.44 s (28.53%)
+[INFO] [1796900791.178502412] [performance_monitor]: [PERFORMANCE] Total duration: 68.14 s
+[INFO] [1796900791.179243216] [performance_monitor]: ======================================
+[INFO] [1796900801.236363756] [performance_monitor]: ======================================
+[INFO] [1796900801.236935492] [performance_monitor]: [PERFORMANCE] Total distance: 12.352 m
+[INFO] [1796900801.237415967] [performance_monitor]: [PERFORMANCE] Average velocity: 0.158 m/s
+[INFO] [1796900801.237903174] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900801.238294781] [performance_monitor]: [PERFORMANCE] Moving time: 58.28 s (74.58%)
+[INFO] [1796900801.238844686] [performance_monitor]: [PERFORMANCE] Stationary time: 19.86 s (25.42%)
+[INFO] [1796900801.239402296] [performance_monitor]: [PERFORMANCE] Total duration: 78.14 s
+[INFO] [1796900801.239942644] [performance_monitor]: ======================================
+[INFO] [1796900811.236214619] [performance_monitor]: ======================================
+[INFO] [1796900811.236659166] [performance_monitor]: [PERFORMANCE] Total distance: 14.126 m
+[INFO] [1796900811.236995739] [performance_monitor]: [PERFORMANCE] Average velocity: 0.160 m/s
+[INFO] [1796900811.237348323] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900811.237742575] [performance_monitor]: [PERFORMANCE] Moving time: 65.94 s (74.81%)
+[INFO] [1796900811.238068138] [performance_monitor]: [PERFORMANCE] Stationary time: 22.20 s (25.19%)
+[INFO] [1796900811.238535268] [performance_monitor]: [PERFORMANCE] Total duration: 88.14 s
+[INFO] [1796900811.239027475] [performance_monitor]: ======================================
+[INFO] [1796900821.238937987] [performance_monitor]: ======================================
+[INFO] [1796900821.239376021] [performance_monitor]: [PERFORMANCE] Total distance: 14.897 m
+[INFO] [1796900821.239738995] [performance_monitor]: [PERFORMANCE] Average velocity: 0.152 m/s
+[INFO] [1796900821.240055711] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900821.240449362] [performance_monitor]: [PERFORMANCE] Moving time: 72.64 s (74.02%)
+[INFO] [1796900821.240789382] [performance_monitor]: [PERFORMANCE] Stationary time: 25.50 s (25.98%)
+[INFO] [1796900821.241130545] [performance_monitor]: [PERFORMANCE] Total duration: 98.14 s
+[INFO] [1796900821.241574541] [performance_monitor]: ======================================
+[INFO] [1796900831.239059873] [performance_monitor]: ======================================
+[INFO] [1796900831.239607684] [performance_monitor]: [PERFORMANCE] Total distance: 16.532 m
+[INFO] [1796900831.240118376] [performance_monitor]: [PERFORMANCE] Average velocity: 0.153 m/s
+[INFO] [1796900831.240546021] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900831.240895018] [performance_monitor]: [PERFORMANCE] Moving time: 79.78 s (73.77%)
+[INFO] [1796900831.241348692] [performance_monitor]: [PERFORMANCE] Stationary time: 28.36 s (26.23%)
+[INFO] [1796900831.241763934] [performance_monitor]: [PERFORMANCE] Total duration: 108.14 s
+[INFO] [1796900831.242058689] [performance_monitor]: ======================================
+[INFO] [1796900841.240994928] [performance_monitor]: ======================================
+[INFO] [1796900841.241390864] [performance_monitor]: [PERFORMANCE] Total distance: 19.107 m
+[INFO] [1796900841.241771100] [performance_monitor]: [PERFORMANCE] Average velocity: 0.162 m/s
+[INFO] [1796900841.242111621] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900841.242508849] [performance_monitor]: [PERFORMANCE] Moving time: 87.58 s (74.13%)
+[INFO] [1796900841.243054246] [performance_monitor]: [PERFORMANCE] Stationary time: 30.56 s (25.87%)
+[INFO] [1796900841.243567983] [performance_monitor]: [PERFORMANCE] Total duration: 118.14 s
+[INFO] [1796900841.244021166] [performance_monitor]: ======================================
+[INFO] [1796900851.245258423] [performance_monitor]: ======================================
+[INFO] [1796900851.245693502] [performance_monitor]: [PERFORMANCE] Total distance: 22.033 m
+[INFO] [1796900851.246042429] [performance_monitor]: [PERFORMANCE] Average velocity: 0.172 m/s
+[INFO] [1796900851.246489190] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900851.246976919] [performance_monitor]: [PERFORMANCE] Moving time: 97.58 s (76.15%)
+[INFO] [1796900851.247414492] [performance_monitor]: [PERFORMANCE] Stationary time: 30.56 s (23.85%)
+[INFO] [1796900851.247908793] [performance_monitor]: [PERFORMANCE] Total duration: 128.14 s
+[INFO] [1796900851.248240067] [performance_monitor]: ======================================
+[INFO] [1796900861.245126225] [performance_monitor]: ======================================
+[INFO] [1796900861.245517322] [performance_monitor]: [PERFORMANCE] Total distance: 22.058 m
+[INFO] [1796900861.245810794] [performance_monitor]: [PERFORMANCE] Average velocity: 0.160 m/s
+[INFO] [1796900861.246131618] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900861.246485745] [performance_monitor]: [PERFORMANCE] Moving time: 100.38 s (72.67%)
+[INFO] [1796900861.246802672] [performance_monitor]: [PERFORMANCE] Stationary time: 37.76 s (27.33%)
+[INFO] [1796900861.247092989] [performance_monitor]: [PERFORMANCE] Total duration: 138.14 s
+[INFO] [1796900861.247439872] [performance_monitor]: ======================================
+[INFO] [1796900871.257296688] [performance_monitor]: ======================================
+[INFO] [1796900871.257752456] [performance_monitor]: [PERFORMANCE] Total distance: 22.058 m
+[INFO] [1796900871.258095863] [performance_monitor]: [PERFORMANCE] Average velocity: 0.149 m/s
+[INFO] [1796900871.258406057] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+[INFO] [1796900871.258815478] [performance_monitor]: [PERFORMANCE] Moving time: 100.38 s (67.76%)
+[INFO] [1796900871.259108159] [performance_monitor]: [PERFORMANCE] Stationary time: 47.76 s (32.24%)
+[INFO] [1796900871.259392124] [performance_monitor]: [PERFORMANCE] Total duration: 148.14 s
+[INFO] [1796900871.259769093] [performance_monitor]: ======================================
+[INFO] [1796900873.947245857] [performance_monitor]: ======================================
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.947768120] [performance_monitor]: [PERFORMANCE] Total distance: 22.058 m
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.948088894] [performance_monitor]: [PERFORMANCE] Average velocity: 0.146 m/s
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.948376606] [performance_monitor]: [PERFORMANCE] Maximum velocity: 0.350 m/s
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.948716496] [performance_monitor]: [PERFORMANCE] Moving time: 100.38 s (66.55%)
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.948987707] [performance_monitor]: [PERFORMANCE] Stationary time: 50.46 s (33.45%)
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.949348636] [performance_monitor]: [PERFORMANCE] Total duration: 150.84 s
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[INFO] [1796900873.949780029] [performance_monitor]: ======================================
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
