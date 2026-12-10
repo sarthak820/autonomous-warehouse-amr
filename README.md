@@ -6,7 +6,7 @@
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04-orange)
 ![License](https://img.shields.io/badge/License-Apache%202.0-green)
 
-## 1. Project Overview
+## Project Overview
 
 An autonomous differential-drive mobile robot developed
 for warehouse environments using ROS 2, Gazebo and Nav2.
@@ -42,7 +42,7 @@ the saved map and execute simulated logistics missions.
 
 ![Mission Results](docs/screenshots/mission_results.png)
 
-## 2. Project Objectives
+## Project Objectives
 
 - Develop a differential-drive mobile robot from scratch.
 - Integrate LiDAR, odometry and coordinate transformations.
@@ -53,7 +53,7 @@ the saved map and execute simulated logistics missions.
 - Execute autonomous warehouse logistics missions.
 - Evaluate system performance using quantitative metrics.
 
-## 3. Key Features
+## Key Features
 
 - Custom URDF robot model
 - Gazebo warehouse simulation
@@ -75,7 +75,7 @@ the saved map and execute simulated logistics missions.
 - Collision monitoring
 - Real-time performance monitoring
 
-## 4. Technology Stack
+## Technology Stack
 
 | Technology | Application |
 |---|---|
@@ -93,7 +93,7 @@ the saved map and execute simulated logistics missions.
 | DWB | Local trajectory control |
 | Git | Version control |
 
-## 5. System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -139,7 +139,7 @@ flowchart TD
 Mapping and saved-map localization operate in separate
 launch modes.
 
-## 6. Robot Specifications
+## Robot Specifications
 
 | Parameter | Specification |
 |---|---|
@@ -157,7 +157,7 @@ launch modes.
 | Maximum configured angular velocity | 0.80 rad/s |
 | Warehouse dimensions | Approximately 10 x 10 m |
 
-## 7. Autonomous Frontier Exploration
+## Autonomous Frontier Exploration
 
 The custom exploration algorithm identifies boundaries
 between known free space and unexplored regions.
@@ -184,7 +184,7 @@ Progress monitoring, temporary blacklisting and watchdog
 recovery mechanisms are used to handle unsuccessful
 exploration attempts.
 
-## 8. Custom A* Path Planning
+## Custom A* Path Planning
 
 A custom grid-based A* planner was developed independently
 of the Nav2 global planner.
@@ -207,7 +207,7 @@ Features include:
 The generated path can be executed through a separate
 custom path follower using the Nav2 FollowPath action.
 
-## 9. Warehouse Task Management
+## Warehouse Task Management
 
 A priority-based warehouse task manager coordinates
 simulated pickup and delivery operations.
@@ -233,7 +233,7 @@ timeouts, cancellation and retry attempts.
 Loading and unloading operations are simulated using
 timed states rather than physical manipulation hardware.
 
-## 10. Performance Evaluation
+## Performance Evaluation
 
 ### Frontier Exploration Optimization
 
@@ -310,7 +310,7 @@ experiment rather than a comprehensive benchmark.
 
 Experimental logs are available in `experiments/logs/`.
 
-## 11. Repository Structure
+## Repository Structure
 
 ```text
 autonomous-warehouse-amr/
@@ -334,7 +334,7 @@ autonomous-warehouse-amr/
     └── logs/
 ```
 
-## 12. Installation
+## Installation
 
 ### Prerequisites
 
@@ -371,7 +371,7 @@ colcon build --symlink-install
 source install/setup.bash
 ```
 
-## 13. Running the Project
+## Running the Project
 
 ### Mode 1: Autonomous Warehouse Exploration
 
@@ -475,7 +475,7 @@ ros2 run amr_control performance_monitor \
 --ros-args -p use_sim_time:=true
 ```
 
-## 14. Important ROS 2 Interfaces
+## Important ROS 2 Interfaces
 
 | Interface | Purpose |
 |---|---|
@@ -492,7 +492,7 @@ ros2 run amr_control performance_monitor \
 | /navigate_to_pose | Navigation action |
 | /follow_path | Path execution action |
 
-## 15. Coordinate Transformation Architecture
+## Coordinate Transformation Architecture
 
 ```text
 map
@@ -505,7 +505,7 @@ map
 The robot_state_publisher provides the remaining
 robot model transformations.
 
-## 16. Troubleshooting
+## Troubleshooting
 
 ### Gazebo Multicast Communication Error
 
@@ -561,7 +561,7 @@ Expected lifecycle state:
 active [3]
 ```
 
-## 17. Current Limitations
+## Current Limitations
 
 - The system has been validated in simulation only.
 - Warehouse loading and unloading are simulated.
@@ -574,7 +574,7 @@ active [3]
 - The corrected waypoint timing implementation requires
   additional runtime verification.
 
-## 18. Future Improvements
+## Future Improvements
 
 - Physical AMR deployment
 - Dynamic obstacle-aware global replanning
@@ -585,11 +585,11 @@ active [3]
 - Advanced task scheduling
 - Automated integration and regression testing
 
-## 19. Author
+## Author
 
 **Sarthak Patil**
 
-## 20. License
+## License
 
 This project is licensed under the Apache License 2.0.
 
