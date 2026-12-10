@@ -589,16 +589,6 @@ active [3]
 
 **Sarthak Patil**
 
-Mechanical Engineering | Mechatronics | Robotics
-
-Interests:
-
-- Robotics Software Engineering
-- Autonomous Mobile Robots
-- ROS 2
-- Robot Navigation and Control
-- Industrial Automation
-
 ## 20. License
 
 This project is licensed under the Apache License 2.0.
